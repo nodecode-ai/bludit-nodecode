@@ -1,0 +1,146 @@
+.ncai-accent {
+	color: #f97316;
+}
+
+.ncai-btn-primary {
+	background-color: #111827;
+	border-color: #111827;
+	color: #ffffff;
+}
+
+.ncai-btn-primary:hover,
+.ncai-btn-primary:focus {
+	background-color: #f97316;
+	border-color: #f97316;
+	color: #ffffff;
+}
+
+.ncai-card {
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 6px;
+	padding: 1.25rem;
+}
+
+.ncai-status-grid {
+	display: grid;
+	grid-template-columns: auto auto 1fr;
+	gap: 1rem 1.75rem;
+	align-items: start;
+}
+
+@media (max-width: 640px) {
+	.ncai-status-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.ncai-status-grid code {
+	white-space: nowrap;
+}
+
+.ncai-test-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.65rem;
+}
+
+select.ncai-select,
+.ncai-root select.form-control,
+.ncai-modal select.form-control {
+	height: auto !important;
+	min-height: 38px;
+	padding: 0.45rem 2rem 0.45rem 0.75rem !important;
+	line-height: 1.4 !important;
+	font-size: 0.94rem;
+}
+
+.ncai-label {
+	display: block;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #6b7280;
+	margin-bottom: 0.2rem;
+}
+
+.ncai-seo-box {
+	background: #f9fafb;
+	border: 1px solid #e5e7eb;
+	border-left: 3px solid #f97316;
+	border-radius: 4px;
+	padding: 0.75rem 1rem;
+}
+
+.ncai-seo-value {
+	font-size: 0.92rem;
+	color: #111827;
+	word-break: break-word;
+}
+
+.ncai-result-area {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.88rem;
+	background: #fcfcfd;
+}
+
+.ncai-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 1060;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+}
+
+.ncai-modal.d-none {
+	display: none !important;
+}
+
+.ncai-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(17, 24, 39, 0.55);
+}
+
+.ncai-modal-dialog {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	max-width: 720px;
+	max-height: 90vh;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+.ncai-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.9rem 1.25rem;
+	border-bottom: 1px solid #e5e7eb;
+	background: #ffffff;
+}
+
+.ncai-modal-body {
+	padding: 1.15rem 1.25rem;
+	overflow-y: auto;
+}
+
+.ncai-modal-footer {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	padding: 0.75rem 1.25rem;
+	border-top: 1px solid #e5e7eb;
+	background: #f9fafb;
+}

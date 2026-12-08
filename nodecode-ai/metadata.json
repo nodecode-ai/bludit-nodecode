@@ -1,0 +1,10 @@
+{
+	"author": "Foresight Labs",
+	"email": "",
+	"website": "https://nodecode.ai/cyber",
+	"version": "1.0.0",
+	"releaseDate": "2026-12-08",
+	"license": "MIT",
+	"compatible": "3.15,3.16,3.17,3.18,3.19,3.20,3.21,3.22",
+	"notes": "Requires PHP 7.4+ with cURL and JSON extensions and a Nodecode API key."
+}
